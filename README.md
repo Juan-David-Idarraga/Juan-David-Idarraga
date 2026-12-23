@@ -30,7 +30,7 @@ Desarrollo sistemas de venta, pedidos y automatización para restaurantes y come
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
 | **Burger House** | Kiosco de autoservicio con carta móvil, cocina en vivo, seguimiento por QR y cierre de caja | React, TypeScript, Vite, Tailwind CSS, Zustand, Supabase |
-| **HelPet** | App móvil con alertas de mascotas en el mapa, comunidad y directorio de aliados | React Native, Expo, TypeScript, Supabase, PostGIS |
+| **HelPet** | App móvil con alertas de mascotas, plan de búsqueda, cartel con QR y reservas de servicios | React Native, Expo, TypeScript, Supabase, PostGIS |
 | **IARA** | Sitio editorial para un atelier de moda a medida | HTML, CSS, JavaScript, Node.js |
 | **Bus del Sabor** | Punto de venta de escritorio con cocina en red local, impresión térmica y analíticas | Electron, Node.js, Express, PostgreSQL |
 | **[Fundación Reiki](https://fundacion-reiki.vercel.app)** | Sitio institucional y plataforma de formación en línea | Next.js, React, TypeScript, Supabase |
