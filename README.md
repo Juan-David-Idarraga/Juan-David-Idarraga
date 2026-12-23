@@ -1,61 +1,52 @@
-# 👋 Hola, soy Juan David Idarraga
-### Ingeniero de Software | Desarrollador Full-Stack & Móvil | Analista de Datos
+<div align="center">
 
-Soy un desarrollador apasionado por crear soluciones tecnológicas que resuelvan problemas operativos reales de las empresas. Actualmente curso la Ingeniería en Ejecución en Informática en el Instituto Profesional AIEP. Mi enfoque combina una sólida base en arquitectura de software con experiencia práctica en logística, control de inventarios y operaciones comerciales.
+<a href="https://juan-david-idarraga.github.io/"><img src="https://juan-david-idarraga.github.io/brand/logo-juan-david.webp" width="150" alt="Logo de Juan David Idarraga"></a>
 
-### 🚀 Sobre mí
-- 🛠️ Me especializo en el desarrollo de **Sistemas de Punto de Venta (POS)**, plataformas de gestión web y aplicaciones móviles nativas/multiplataforma.
-- 💡 Mi valor añadido: Entiendo la lógica de los negocios desde adentro. Diseño flujos de trabajo eficientes, desde la cuadratura de cajas y pantallas de cocina hasta integraciones complejas de delivery (Uber, PedidosYa).
-- ☁️ Priorizo el despliegue optimizado y seguro para mis clientes utilizando plataformas como **Vercel**.
-- 📈 Actualmente estoy explorando la integración de **Machine Learning y Análisis de Datos** para crear herramientas inteligentes orientadas a la toma de decisiones corporativas.
-- 🌱 Busco siempre aplicar pensamiento crítico, comunicación clara y buenas prácticas en cada línea de código.
+# Juan David Idarraga
 
----
+### Desarrollador Full-Stack y Móvil
 
-### 💻 Stack Tecnológico
+Desarrollo sistemas de venta, pedidos y automatización para restaurantes y comercios.
 
-**Frontend & Web:**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+[![Portafolio](https://img.shields.io/badge/Ver_portafolio-DFBD4F?style=for-the-badge&logo=googlechrome&logoColor=black)](https://juan-david-idarraga.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-david-idarraga-11088b387/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/56974464827)
+[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tecnologyofjota@gmail.com)
 
-**Mobile:**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
-**Backend & Bases de Datos:**
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+</div>
 
 ---
 
-### 📂 Proyectos Destacados
+## Sobre mí
 
-#### 🛒 Sistema POS & Gestión Gastronómica (En Desarrollo)
-Sistema integral de Punto de Venta diseñado para restaurantes y comercios. 
-* **Características:** Gestión de comandas, pantallas de cocina, cuadratura de caja e integración y reconciliación de ingresos provenientes de plataformas de terceros (Uber Eats, PedidosYa).
-* **Enfoque:** Optimización de tiempos en cocina y control exacto de inventarios, solucionando problemas logísticos reales.
+- Construyo **sistemas de punto de venta, plataformas web y aplicaciones móviles**.
+- Conozco el negocio desde adentro: tengo experiencia en logística, inventarios y operación comercial.
+- Curso **Ingeniería en Ejecución en Informática** en el Instituto Profesional AIEP.
+- Tengo una certificación en Inteligencia Artificial de Oracle.
+- Vivo en Santiago, Chile, y estoy disponible para proyectos freelance.
 
-#### 🌐 Plataforma Web - Fundación Reiki
-Desarrollo de una plataforma web moderna e institucional orientada a la autogestión rápida y segura.
-* **Stack:** Next.js, Supabase, desplegado en Vercel.
-* **Enfoque:** Arquitectura frontend de alto rendimiento y base de datos escalable, entregando al cliente un sitio rápido, seguro y fácil de mantener.
+## Proyectos
 
-#### 📱 Aplicaciones Móviles Android
-Desarrollo de aplicaciones orientadas a la usabilidad y la gestión de datos en tiempo real.
-* **Características:** Implementación de sistemas CRUD, dashboards analíticos, diseño de interfaces intuitivas y flujos de autenticación segura (Login).
-* **Stack:** Construidas de forma nativa y multiplataforma, conectadas a bases de datos relacionales.
+| Proyecto | Qué hace | Tecnologías |
+|---|---|---|
+| **Burger House** | Kiosco de autoservicio con carta móvil, cocina en vivo, seguimiento por QR y cierre de caja | React, TypeScript, Vite, Tailwind CSS, Zustand, Supabase |
+| **HelPet** | App móvil con alertas de mascotas en el mapa, comunidad y directorio de aliados | React Native, Expo, TypeScript, Supabase, PostGIS |
+| **IARA** | Sitio editorial para un atelier de moda a medida | HTML, CSS, JavaScript, Node.js |
+| **Bus del Sabor** | Punto de venta de escritorio con cocina en red local, impresión térmica y analíticas | Electron, Node.js, Express, PostgreSQL |
+| **[Fundación Reiki](https://fundacion-reiki.vercel.app)** | Sitio institucional y plataforma de formación en línea | Next.js, React, TypeScript, Supabase |
+| **Interagro** | Catálogo comercial con pedidos por WhatsApp | Next.js, TypeScript, Zustand, Supabase |
+| **Family Waffles** | Punto de venta con pedidos móviles, comandas y cierre de turno | — |
 
----
+El código de estos proyectos es privado. En el [portafolio](https://juan-david-idarraga.github.io/#proyectos) están los casos de estudio con capturas.
 
-### 📫 Contáctame
-Si tienes un proyecto en mente o buscas un desarrollador comprometido y resolutivo:
-- 📧 Correo: tecnologyofjota@gmail.com
-- 📱 Teléfono: +56 9 7446 4827
-- 📍 Ubicación: Santiago, Chile
+## Tecnologías
+
+**Web:** ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?logo=tailwindcss&logoColor=38BDF8)
+
+**Móvil y escritorio:** ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-2B2E3A?logo=electron&logoColor=9FEAF9)
+
+**Backend y datos:** ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-181818?logo=supabase&logoColor=3FCF8E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+
+## Hablemos
+
+Si tienes un local, un comercio o una idea que necesita un sistema a su medida, escríbeme por [WhatsApp](https://wa.me/56974464827) o a tecnologyofjota@gmail.com.
