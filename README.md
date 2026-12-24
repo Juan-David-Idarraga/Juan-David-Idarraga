@@ -1,3 +1,5 @@
+![Juan David Idarraga, desarrollador full-stack y móvil](docs/readme/portada.webp)
+
 <div align="center">
 
 <a href="https://juan-david-idarraga.github.io/"><img src="https://juan-david-idarraga.github.io/brand/logo-juan-david.webp" width="150" alt="Logo de Juan David Idarraga"></a>
@@ -6,7 +8,7 @@
 
 ### Desarrollador Full-Stack y Móvil
 
-Desarrollo sistemas de venta, pedidos y automatización para restaurantes y comercios.
+Desarrollo herramientas web, móviles y de escritorio para negocios y oficios.
 
 [![Portafolio](https://img.shields.io/badge/Ver_portafolio-DFBD4F?style=for-the-badge&logo=googlechrome&logoColor=black)](https://juan-david-idarraga.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-david-idarraga-11088b387/)
@@ -29,6 +31,8 @@ Desarrollo sistemas de venta, pedidos y automatización para restaurantes y come
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
+| **[The Office](https://juan-david-idarraga.github.io/The-Office/)** | Museo de proyectos y oficina en 3D con robots que ayudan | JavaScript, Three.js |
+| **[La Pila](https://github.com/Juan-David-Idarraga/La-Pila)** | Armador de hamburguesas en 3D | JavaScript, Three.js |
 | **Burger House** | Kiosco de autoservicio con carta móvil, cocina en vivo, seguimiento por QR y cierre de caja | React, TypeScript, Vite, Tailwind CSS, Zustand, Supabase |
 | **HelPet** | App móvil con alertas de mascotas, plan de búsqueda, cartel con QR y reservas de servicios | React Native, Expo, TypeScript, Supabase, PostGIS |
 | **IARA** | Sitio editorial para un atelier de moda a medida | HTML, CSS, JavaScript, Node.js |
@@ -37,7 +41,7 @@ Desarrollo sistemas de venta, pedidos y automatización para restaurantes y come
 | **Interagro** | Catálogo comercial con pedidos por WhatsApp | Next.js, TypeScript, Zustand, Supabase |
 | **Family Waffles** | Punto de venta con pedidos móviles, comandas y cierre de turno | — |
 
-El código de estos proyectos es privado. En el [portafolio](https://juan-david-idarraga.github.io/#proyectos) están los casos de estudio con capturas.
+The Office y La Pila tienen el código abierto; el resto es privado. En el [portafolio](https://juan-david-idarraga.github.io/#proyectos) están los casos de estudio con capturas.
 
 ## Tecnologías
 
@@ -49,4 +53,4 @@ El código de estos proyectos es privado. En el [portafolio](https://juan-david-
 
 ## Hablemos
 
-Si tienes un local, un comercio o una idea que necesita un sistema a su medida, escríbeme por [WhatsApp](https://wa.me/56974464827) o a tecnologyofjota@gmail.com.
+Si tienes un negocio, un oficio o una idea que necesita un sistema a su medida, escríbeme por [WhatsApp](https://wa.me/56974464827) o a tecnologyofjota@gmail.com.
